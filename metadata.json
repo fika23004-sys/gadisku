@@ -1,0 +1,6 @@
+{
+  "name": "GADISku Go — Pasar Digital Inklusif",
+  "description": "Prototipe web pasar digital inklusif GADISku Go yang menghubungkan katalog produk, pemesanan WhatsApp, paket instansi, pengelolaan pesanan, persetujuan dokumentasi peserta, dan pengukuran dampak sosial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
